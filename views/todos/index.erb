@@ -19,6 +19,10 @@
                 <button type="submit">Klar</button>
             </form>
 
+            <form action="/todos/<%= todo["id"] %>/edit" method="POST">
+                <button type="submit">edit</button>
+            </form>
+
             <form action="/todos/<%= todo["id"] %>/delete" method="POST">
                 <button type="submit">Ta bort</button>
             </form>
